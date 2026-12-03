@@ -201,13 +201,13 @@ I'm passionate about building digital tools that solve real-world problems, simp
 
 <h2 align="center">📩 Contacto | Contact</h2>
 
-<div align="justify">
+<p align="center">
+  ¿Tienes una idea, necesitas desarrollar un proyecto o buscas una solución tecnológica? ¡Hablemos!
+</p>
 
-¿Tienes una idea, necesitas desarrollar un proyecto o buscas una solución tecnológica? ¡Hablemos!
-
-Do you have an idea, need a project developed, or are you looking for a technology solution? Let's talk!
-
-</div>
+<p align="center">
+  Do you have an idea, need a project developed, or are you looking for a technology solution? Let's talk!
+</p>
 
 <table align="center">
   <tr>
