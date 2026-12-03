@@ -171,9 +171,6 @@ I'm passionate about building digital tools that solve real-world problems, simp
   <img src="https://img.shields.io/github/last-commit/Pablitus666/Pablitus666?label=README%20actualizado&color=6E40C9&style=for-the-badge" alt="Última actualización del perfil">
 </p>
 
-<p align="center">
-  <em>Indicadores públicos obtenidos mediante GitHub y Shields.io. Se utilizan badges ligeros en lugar de tarjetas estadísticas externas que pueden dejar de cargar.</em>
-</p>
 
 <h2 align="center">🌎 Encuéntrame | Find Me</h2>
 
