@@ -85,73 +85,95 @@ I'm passionate about building digital tools that solve real-world problems, simp
   </tbody>
 </table>
 
-<h2 align="center">🛠️ Proyectos | Projects</h2>
+<h2 align="center">⭐ Proyectos destacados | Featured Projects</h2>
 
 <table align="center">
   <thead>
     <tr>
       <th align="center">Proyecto</th>
       <th align="center">Descripción</th>
-      <th align="center">Tecnología</th>
+      <th align="center">Tecnologías</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/Pablitus666/Audio-Converter">Audio-Converter</a></td>
-      <td align="center">Conversión de archivos de audio.</td>
-      <td align="center">C# / .NET</td>
+      <td align="center"><a href="https://github.com/Pablitus666/Transcriptor"><strong>Transcriptor</strong></a></td>
+      <td>Transcripción automática de audio con alineación por palabra, identificación de oradores y exportación a Word.</td>
+      <td>Python · WhisperX · CUDA · Tkinter</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Pablitus666/Image_Converter">Image_Converter</a></td>
-      <td align="center">Conversión de imágenes.</td>
-      <td align="center">Python</td>
+      <td align="center"><a href="https://github.com/Pablitus666/Hardware---Diagnostics"><strong>Hardware Diagnostics</strong></a></td>
+      <td>Inventario y diagnóstico integral de hardware, evaluación del sistema y generación de reportes HTML offline.</td>
+      <td>PowerShell · CIM/WMI · HTML</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Pablitus666/Sleep---Alarm">Sleep---Alarm</a></td>
-      <td align="center">Herramienta de alarma y temporizador.</td>
-      <td align="center">C# / .NET</td>
+      <td align="center"><a href="https://github.com/Pablitus666/Mejorar_Imagenes_con_IA"><strong>Improve Images – IA</strong></a></td>
+      <td>Restauración generativa, mejora facial y ampliación de fotografías mediante modelos de inteligencia artificial.</td>
+      <td>Python · CodeFormer · HYPIR · Real-ESRGAN</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Pablitus666/Info-RAM">Info-RAM</a></td>
-      <td align="center">Información del uso de memoria RAM.</td>
-      <td align="center">C# / .NET</td>
+      <td align="center"><a href="https://github.com/Pablitus666/Sleep---Alarm"><strong>AlarmaSueño</strong></a></td>
+      <td>Aplicación de alarmas con ejecución en segundo plano, persistencia de estado y arquitectura limpia.</td>
+      <td>C# · .NET 9 · WinForms</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Pablitus666/ClearCacheIcons">ClearCacheIcons</a></td>
-      <td align="center">Utilidad para limpiar la caché de iconos.</td>
-      <td align="center">C#</td>
+      <td align="center"><a href="https://github.com/Pablitus666/Wordy"><strong>Wordy</strong></a></td>
+      <td>Búsqueda avanzada y formato inteligente en documentos Word, incluso cuando las palabras están fragmentadas en la estructura XML.</td>
+      <td>Python · XML · DOCX</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Pablitus666/Shutdown-Utility-for-Windows">Shutdown-Utility-for-Windows</a></td>
-      <td align="center">Utilidad para administrar el apagado de Windows.</td>
-      <td align="center">C# / WinForms</td>
+      <td align="center"><a href="https://github.com/Pablitus666/PS2Tools"><strong>PS2Tools</strong></a></td>
+      <td>Identificación y análisis técnico offline de discos de PlayStation 2 con generación de informes.</td>
+      <td>C# · .NET 8 · PowerShell 7</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Pablitus666/Camara-Gesell-Web">Camara-Gesell-Web</a></td>
-      <td align="center">Proyecto web de Cámara Gesell.</td>
-      <td align="center">JavaScript / PWA</td>
+      <td align="center"><a href="https://github.com/Pablitus666/Audio-Converter"><strong>Audio Converter</strong></a></td>
+      <td>Conversión de audio por lotes con progreso real, cancelación de tareas y procesamiento mediante FFmpeg.</td>
+      <td>C# · .NET 8 · FFmpeg</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/Pablitus666/Image_Converter"><strong>Image Converter</strong></a></td>
+      <td>Herramienta de escritorio para conversión de imágenes con interfaz gráfica y distribución portable.</td>
+      <td>Python · Tkinter · PyInstaller</td>
+    </tr>
+    <tr>
+      <td align="center"><a href="https://github.com/Pablitus666/Audiobook-Generator"><strong>Audiobook Generator</strong></a></td>
+      <td>Conversión de documentos en audiolibros MP3, con procesamiento por capítulos, OCR y síntesis de voz.</td>
+      <td>Python · TTS · OCR · FFmpeg</td>
     </tr>
   </tbody>
 </table>
 
+<h3 align="center">🧰 Otros proyectos | Other Projects</h3>
+
+<p align="center">
+  <a href="https://github.com/Pablitus666/Shutdown-Utility-for-Windows">Shutdown Utility</a> ·
+  <a href="https://github.com/Pablitus666/Info-RAM">Info-RAM</a> ·
+  <a href="https://github.com/Pablitus666/Weather">Weather</a> ·
+  <a href="https://github.com/Pablitus666/QR-Generator">QR Generator</a> ·
+  <a href="https://github.com/Pablitus666/Stegano">Stegano</a> ·
+  <a href="https://github.com/Pablitus666/PDF-Password">PDF Password</a> ·
+  <a href="https://github.com/Pablitus666/Wifi---Scanner">WiFi Scanner</a> ·
+  <a href="https://github.com/Pablitus666/OMDownloader">OMDownloader</a>
+</p>
+
 <h2 align="center">💻 Tecnologías | Technologies</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,html,css,js,react,nodejs,git,github,vscode,linux,windows" alt="Tecnologías">
+  <img src="https://skillicons.dev/icons?i=python,cs,dotnet,powershell,html,css,js,react,nodejs,git,github,vscode,linux,windows" alt="Tecnologías">
 </p>
 
 <h2 align="center">📊 Estadísticas de GitHub | GitHub Stats</h2>
 
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=Pablitus666&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="Estadísticas de GitHub">
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pablitus666&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Lenguajes más utilizados">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPablitus666&query=%24.public_repos&label=Repositorios%20p%C3%BAblicos&color=0A66C2&style=for-the-badge" alt="Repositorios públicos">
+  <img src="https://img.shields.io/github/followers/Pablitus666?label=Seguidores&color=238636&style=for-the-badge" alt="Seguidores de GitHub">
+  <img src="https://img.shields.io/github/last-commit/Pablitus666/Pablitus666?label=README%20actualizado&color=6E40C9&style=for-the-badge" alt="Última actualización del perfil">
+</p>
+
+<p align="center">
+  <em>Indicadores públicos obtenidos mediante GitHub y Shields.io. Se utilizan badges ligeros en lugar de tarjetas estadísticas externas que pueden dejar de cargar.</em>
+</p>
 
 <h2 align="center">🌎 Encuéntrame | Find Me</h2>
 
