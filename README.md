@@ -27,7 +27,7 @@
       </a>
     </td>
     <td align="center">
-      <a href="mailto:pablitus666@gmail.com">
+      <a href="mailto:pharmakoz@gmail.com">
         <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
       </a>
     </td>
@@ -217,7 +217,7 @@ Do you have an idea, need a project developed, or are you looking for a technolo
       </a>
     </td>
     <td align="center">
-      <a href="mailto:pablitus666@gmail.com">
+      <a href="mailto:pharmakoz@gmail.com">
         <img src="https://img.shields.io/badge/Gmail-Enviar%20correo-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar correo">
       </a>
     </td>
